@@ -1,0 +1,14 @@
+C:\Users\hogue\repos\Module 2 Review\bin\Debug\net9.0\Module 2 Review.exe
+C:\Users\hogue\repos\Module 2 Review\bin\Debug\net9.0\Module 2 Review.deps.json
+C:\Users\hogue\repos\Module 2 Review\bin\Debug\net9.0\Module 2 Review.runtimeconfig.json
+C:\Users\hogue\repos\Module 2 Review\bin\Debug\net9.0\Module 2 Review.dll
+C:\Users\hogue\repos\Module 2 Review\bin\Debug\net9.0\Module 2 Review.pdb
+C:\Users\hogue\repos\Module 2 Review\obj\Debug\net9.0\Module 2 Review.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hogue\repos\Module 2 Review\obj\Debug\net9.0\Module 2 Review.AssemblyInfoInputs.cache
+C:\Users\hogue\repos\Module 2 Review\obj\Debug\net9.0\Module 2 Review.AssemblyInfo.cs
+C:\Users\hogue\repos\Module 2 Review\obj\Debug\net9.0\Module 2 Review.csproj.CoreCompileInputs.cache
+C:\Users\hogue\repos\Module 2 Review\obj\Debug\net9.0\Module 2 Review.dll
+C:\Users\hogue\repos\Module 2 Review\obj\Debug\net9.0\refint\Module 2 Review.dll
+C:\Users\hogue\repos\Module 2 Review\obj\Debug\net9.0\Module 2 Review.pdb
+C:\Users\hogue\repos\Module 2 Review\obj\Debug\net9.0\Module 2 Review.genruntimeconfig.cache
+C:\Users\hogue\repos\Module 2 Review\obj\Debug\net9.0\ref\Module 2 Review.dll
