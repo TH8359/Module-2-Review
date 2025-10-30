@@ -17,6 +17,24 @@ public class Student
     {
         Grades.AddRange(grades);
     }
+
+    static double CalculateAverageGrade()
+    {
+        double result = 0;
+
+        if (Grades.Count > 0)
+        {
+            foreach (double number in Grades)
+            {
+                result += number;
+            }
+            
+            result /= Grades.Count;
+        }
+        
+        
+        return result;
+    }
     
 }
 
