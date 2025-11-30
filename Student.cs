@@ -2,41 +2,51 @@ namespace Module_2_Review;
 
 public class Student
 {
+
     public string Name { get; set; }
-    public int ID { get; set; }
-    public static List<double> Grades = new List<double>() {};
-
+    public  int ID { get; set; }
+    public  List<double> Grades = new List<double>();
     
     
-    static void AddGrade(double grade)
+     
+
+    public static void AddGrade(Student student, double grade)
     {
-        Grades.Add(grade);
+        student.Grades.Add(grade);
+        
+        
     }
 
-    static void AddGrade(params double[] grades)
+    public static void AddGrade(Student student, params double[] grades)
     {
-        Grades.AddRange(grades);
+        student.Grades.AddRange(grades);
+        
+        
     }
 
-    static double CalculateAverageGrade()
+    
+
+    public static double CalculateAverageGrade(Student student)
     {
         double result = 0;
 
-        if (Grades.Count > 0)
+        if (student.Grades.Count > 0)
         {
-            foreach (double number in Grades)
+            foreach (double number in student.Grades)
             {
                 result += number;
             }
-            
-            result /= Grades.Count;
+
+            result /= student.Grades.Count;
         }
-        
         
         return result;
     }
+
     
 }
+
+
 
 
 

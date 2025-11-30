@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Module 2 Review")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c7c27679c1ec11a1e17a566c883ef726beffc9f2")]
 [assembly: System.Reflection.AssemblyProductAttribute("Module 2 Review")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Module 2 Review")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
